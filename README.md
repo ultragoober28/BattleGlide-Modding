@@ -1,6 +1,5 @@
 # BattleGlide-Modding
-Go to Releases to download the latest version: https://github.com/ultragoober28/BattleGlide-Modding/releases/
-
+BG Mods is just for installing mods onto your headset. BG Mod Builder is for creating and testing your own. You don't need BG Mod Builder for BG Mods to work properly.
 Unreal Engine 4.27.2 is required for proper Mod Builder function.
 
 Join the discord server for downloadable mods, tutorials, support and more:
