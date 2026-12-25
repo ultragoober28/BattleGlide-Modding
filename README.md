@@ -1,6 +1,19 @@
 # BattleGlide-Modding
-BG Mods is just for installing mods onto your headset. BG Mod Builder is for creating and testing your own. You don't need BG Mod Builder for BG Mods to work properly.
-Unreal Engine 4.27.2 is required for proper Mod Builder function.
+### BG Mods
+The app for players. Connect your Quest with a USB cable and BG Mods patches BattleGlide once so it can load mods. After that you can install mods, switch them on and off, and remove them. It comes with ready-made graphics presets, with or without real-time shadows. It backs up your game before patching, and you can restore the original game at any time.
+
+Supports BG 5.2 on Quest. Runs on Windows and macOS
+
+### BG Mod Builder
+The app for making mods. Open the game's original files, which Builder can copy from your headset for you. Browse the assets, swap in your own pictures, sounds, models and settings, and export the result as a `.bgmod` file that anyone can install with BG Mods.
+
+## Roadmap:
+**Late December - Early January:** Ability to switch between an unmodded and modded version of BG. You could play multiplayer without having to restore and patch all the time.
+
+**January - February:** Huge improvements and streamlining of custom levels and models (hopefully)
+
+**February - April:** Custom code execution. Literally no limits with this one
+
 
 Join the discord server for downloadable mods, tutorials, support and more:
 https://discord.gg/xCfZ5kzYs
