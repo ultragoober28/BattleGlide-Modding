@@ -1,4 +1,5 @@
 # BattleGlide-Modding
+**IN A BETA STATE. Expect bugs (and please report them)**
 ### BG Mods
 The app for players. Connect your Quest with a USB cable and BG Mods patches BattleGlide once so it can load mods. After that you can install mods, switch them on and off, and remove them. It comes with ready-made graphics presets, with or without real-time shadows. It backs up your game before patching, and you can restore the original game at any time.
 
