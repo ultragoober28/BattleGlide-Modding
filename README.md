@@ -9,15 +9,13 @@ The app for making mods. Open the game's original files, which Builder can copy 
 Supports BG 5.2 on Quest. Runs on Windows and macOS
 
 ## Roadmap:
-**Late December - Early January:** Ability to switch between an unmodded and modded version of BG. You could play multiplayer without having to restore and patch all the time.
+**December (v2.0.0)** 
+- Ability to switch between an unmodded and modded version of BG. You could play multiplayer without having to restore and patch all the time.
+- Huge improvements and streamlining of custom levels and models
+Release coming 29th or 30th
 
-**January - February:** Huge improvements and streamlining of custom levels and models (hopefully)
-- Already working on this, v1.2.0 added editing the game's own levels
-- More planned ofc (no work done on them)
 
-**February - April:** Custom code execution. Literally no limits with this one if everything goes smoothly
-- I would like to emphasize the "if". This has a really high chance of not working out so don't assume that this is 100% coming. This is just what is planned
-
+**January** Custom code execution. Literally no limits with this one if everything goes smoothly
 
 Join the discord server for downloadable mods, tutorials, support and more:
 https://discord.gg/xCfZ5kzYs
